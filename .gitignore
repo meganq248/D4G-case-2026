@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Custom display folders
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# The data files
+*.csv

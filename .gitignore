@@ -227,6 +227,8 @@ __marimo__/
 desktop.ini
 Thumbs.db
 
-# Data files
+# Original data files
 train.csv
 test.csv
+sample_submission.csv
+Calls for Serivce Data Dictionary (DD).xlsx

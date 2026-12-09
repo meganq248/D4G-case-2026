@@ -227,5 +227,6 @@ __marimo__/
 desktop.ini
 Thumbs.db
 
-# The data files
-*.csv
+# Data files
+train.csv
+test.csv
